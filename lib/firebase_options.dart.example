@@ -28,20 +28,20 @@ class DefaultFirebaseOptions {
 
   // Fill these with your real values or re-generate using `flutterfire configure`
   static const FirebaseOptions web = FirebaseOptions(
-      apiKey: "AIzaSyADyohRSDQ7XDoGnF4qLzeR4g32oLrbwbc",
-      authDomain: "e-learning-management-79797.firebaseapp.com",
-      projectId: "e-learning-management-79797",
-      storageBucket: "e-learning-management-79797.firebasestorage.app",
-      messagingSenderId: "601468166401",
-      appId: "1:601468166401:web:9c3d5dab0eb2f988c7bb00",
-      measurementId: "G-JQBLRCVK5K");
+      apiKey: "YOUR_WEB_API_KEY",
+      authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+      projectId: "YOUR_PROJECT_ID",
+      storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
+      messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+      appId: "YOUR_WEB_APP_ID",
+      measurementId: "YOUR_MEASUREMENT_ID");
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyADyohRSDQ7XDoGnF4qLzeR4g32oLrbwbc',
-    appId: '1:601468166401:android:YOUR_ANDROID_APP_ID',
-    messagingSenderId: '601468166401',
-    projectId: 'e-learning-management-79797',
-    storageBucket: 'e-learning-management-79797.firebasestorage.app',
+    apiKey: 'YOUR_ANDROID_API_KEY',
+    appId: 'YOUR_ANDROID_APP_ID',
+    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
+    projectId: 'YOUR_PROJECT_ID',
+    storageBucket: 'YOUR_PROJECT_ID.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(

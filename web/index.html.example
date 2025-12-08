@@ -21,7 +21,7 @@
   <meta name="description" content="A new Flutter project.">
   <!-- Google Sign-In Web Client ID -->
 
-  <!-- <meta name="google-signin-client_id" content="601468166401-262tn6igmdcfbkf7e5r0dqgutge768u3.apps.googleusercontent.com" /> -->
+  <!-- <meta name="google-signin-client_id" content="YOUR_GOOGLE_SIGNIN_CLIENT_ID" /> -->
   <!-- iOS meta tags & icons -->
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
@@ -40,13 +40,13 @@
     // Import Firebase SDKs
     import { initializeApp } from "https://www.gstatic.com/firebasejs/9.6.1/firebase-app.js";
     const firebaseConfig = {
-  apiKey: "AIzaSyADyohRSDQ7XDoGnF4qLzeR4g32oLrbwbc",
-  authDomain: "e-learning-management-79797.firebaseapp.com",
-  projectId: "e-learning-management-79797",
-  storageBucket: "e-learning-management-79797.firebasestorage.app",
-  messagingSenderId: "601468166401",
-  appId: "1:601468166401:web:9c3d5dab0eb2f988c7bb00",
-  measurementId: "G-JQBLRCVK5K"
+  apiKey: "YOUR_API_KEY",
+  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+  projectId: "YOUR_PROJECT_ID",
+  storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
+  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+  appId: "YOUR_APP_ID",
+  measurementId: "YOUR_MEASUREMENT_ID"
 };
     const app = initializeApp(firebaseConfig);
   </script>

@@ -42,6 +42,17 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 
+# Firebase sensitive files
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+web/index.html
+
+# Environment files
+.env
+.env.*
+*.env
+
 # Keep empty directories markers
 !lib/.gitkeep
 ./gradle
