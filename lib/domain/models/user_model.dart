@@ -38,7 +38,7 @@ class UserModel {
   // ========================================
   // HÀM: fromFirestore() - CLEAN ARCHITECTURE COMPLIANT
   // MÔ TẢ: Tạo UserModel từ DocumentSnapshot (Firebase Firestore)
-  // ========================================
+  // ======================================22==
   factory UserModel.fromFirestore(DocumentSnapshot doc) {
     final data = doc.data() as Map<String, dynamic>? ?? {};
     return UserModel(

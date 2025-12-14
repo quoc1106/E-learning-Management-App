@@ -186,16 +186,18 @@ class CourseInstructorController {
         throw Exception('User not authenticated');
       }
 
-      // 4. Check for duplicate course code
+      // 4. Check for duplicate course code WITHIN THE SAME SEMESTER
+      // Logic: courseCode phải unique trong cùng 1 học kỳ, nhưng có thể trùng ở khác học kỳ
       final existingCourses =
           await CourseInstructorRepository.getInstructorCourses(
               firebaseAuthUid);
       final duplicateCode = existingCourses.any((existingCourse) =>
-          existingCourse.code.toLowerCase() == course.code.toLowerCase());
+          existingCourse.code.toLowerCase() == course.code.toLowerCase() &&
+          existingCourse.semester == course.semester);
 
       if (duplicateCode) {
         return ValidationResult.fieldError(
-            'code', 'This course code already exists');
+            'code', 'This course code already exists in this semester');
       }
 
       // 5. Hardcode status to 'active' for all new courses
@@ -244,7 +246,23 @@ class CourseInstructorController {
         throw Exception('User not authenticated');
       }
 
-      // 4. Update course với instructor validation
+      // 4. Check for duplicate course code WITHIN THE SAME SEMESTER (excluding current course)
+      // Logic: courseCode phải unique trong cùng 1 học kỳ, nhưng có thể trùng ở khác học kỳ
+      final existingCourses =
+          await CourseInstructorRepository.getInstructorCourses(
+              firebaseAuthUid);
+      final duplicateCode = existingCourses.any((existingCourse) =>
+          existingCourse.id !=
+              courseId && // Exclude current course being edited
+          existingCourse.code.toLowerCase() ==
+              updatedCourse.code.toLowerCase() &&
+          existingCourse.semester == updatedCourse.semester);
+
+      if (duplicateCode) {
+        throw Exception('This course code already exists in this semester');
+      }
+
+      // 5. Update course với instructor validation
       final success = await CourseInstructorRepository.updateCourse(
           courseId, updatedCourse, firebaseAuthUid);
 

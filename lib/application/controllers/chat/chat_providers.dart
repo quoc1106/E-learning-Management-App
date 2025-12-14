@@ -117,7 +117,7 @@ final singleInstructorProvider = FutureProvider.autoDispose<UserModel?>((ref) as
   
   try {
     // Lấy admin user (uid = 0VN0wPukCUKLD7FmMWXm)
-    const adminUid = '0VN0wPukCUKLD7FmMWXm';
+    const adminUid = 'pyCW0lVqmxPPw4RutmgPtO6IOXI2';
     final instructor = await repo.getUserProfile(adminUid);
     
     if (instructor != null) {
